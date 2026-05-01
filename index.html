@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>learnwithTLB | The Learning Box International — Home</title>
+    <meta name="description" content="TLB partners with students, educators, institutions, and government agencies to design and deliver learning experiences that are practical, future-focused, and built to last.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ═══════════════ NAVIGATION ═══════════════ -->
+    <nav class="nav" id="navbar">
+        <div class="nav__container">
+            <a href="index.html" class="nav__brand">
+                <span class="nav__brand-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                        <rect x="2" y="2" width="24" height="24" rx="5" stroke="currentColor" stroke-width="2.5"/>
+                        <path d="M8 14L12 18L20 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                learnwith<span class="nav__brand-accent">TLB</span>
+            </a>
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu">
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+            </button>
+            <div class="nav__menu" id="navMenu">
+                <div class="nav__links">
+                    <a href="index.html" class="nav__link active">Home</a>
+                    <a href="about.html" class="nav__link">About Us</a>
+                    <a href="programs.html" class="nav__link">Programs</a>
+                    <div class="nav__dropdown">
+                        <button class="nav__link nav__dropdown-toggle">Who We Serve
+                            <svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <div class="nav__dropdown-menu">
+                            <a href="programs.html" class="nav__dropdown-item">Students</a>
+                            <a href="educators.html" class="nav__dropdown-item">Educators</a>
+                            <a href="higher-ed.html" class="nav__dropdown-item">Higher Education</a>
+                            <a href="government.html" class="nav__dropdown-item">Government & Institutional</a>
+                        </div>
+                    </div>
+                    <div class="nav__dropdown">
+                        <button class="nav__link nav__dropdown-toggle">Consulting
+                            <svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <div class="nav__dropdown-menu">
+                            <a href="consulting.html" class="nav__dropdown-item">General Consulting</a>
+                            <a href="government.html" class="nav__dropdown-item">Government Contracting</a>
+                        </div>
+                    </div>
+                    <a href="gives-back.html" class="nav__link">TLB Gives Back</a>
+                    <a href="contact.html" class="nav__link nav__link--cta">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section class="hero hero--home">
+        <!-- Background Image -->
+    <div class="hero__bg-image" aria-hidden="true"></div>
+        <div class="hero__overlay"></div>
+        <div class="hero__pattern"></div>
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+        <div class="hero__container">
+            <div class="hero__content">
+                <span class="hero__label fade-up">The Learning Box International</span>
+                <h1 class="hero__title fade-up fade-up--delay-1">
+                    Transforming Learning.<br>
+                    Developing Leaders.<br>
+                    Building Capacity.
+                </h1>
+                <p class="hero__lead fade-up fade-up--delay-2">
+                    TLB partners with students, educators, institutions, and government agencies to design and deliver learning experiences that are practical, future-focused, and built to last.
+                </p>
+                <div class="hero__ctas fade-up fade-up--delay-3">
+                    <a href="programs.html" class="btn btn--primary">
+                        Explore Programs
+                        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="consulting.html" class="btn btn--outline-light">Work With TLB</a>
+                </div>
+            </div>
+            <div class="hero__visual fade-up fade-up--delay-2">
+                <div class="hero__card hero__card--1">
+                    <div class="hero__card-icon">📦</div>
+                    <div class="hero__card-title">The Learning Box</div>
+                    <div class="hero__card-text">Every learner receives a curated toolkit</div>
+                </div>
+                <div class="hero__card hero__card--2">
+                    <div class="hero__card-icon">✦</div>
+                    <div class="hero__card-title">TRANSFORM Method</div>
+                    <div class="hero__card-text">Proprietary 9-step framework</div>
+                </div>
+                <div class="hero__card hero__card--3">
+                    <div class="hero__card-icon">✓</div>
+                    <div class="hero__card-title">WOSB · MBE Certified</div>
+                    <div class="hero__card-text">SAM.gov Registered</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scroll-indicator">
+            <span>Scroll to explore</span>
+            <svg width="16" height="24" viewBox="0 0 16 24"><rect x="1" y="1" width="14" height="22" rx="7" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="8" cy="8" r="2" fill="currentColor" class="scroll-dot"/></svg>
+        </div>
+    </section>
+
+    <!-- ═══════════════ CREDENTIAL BAR ═══════════════ -->
+    <div class="cred-bar">
+        <div class="cred-bar__container">
+            <div class="cred-bar__items">
+                <span class="cred-bar__item">Dr. Somachi Kachikwu, EdD, PMP</span>
+                <span class="cred-bar__sep"></span>
+                <span class="cred-bar__item">Woman-Owned Small Business</span>
+                <span class="cred-bar__sep"></span>
+                <span class="cred-bar__item">MBE Certified</span>
+                <span class="cred-bar__sep"></span>
+                <span class="cred-bar__item">SAM.gov Registered</span>
+                <span class="cred-bar__sep cred-bar__sep--hidden"></span>
+                <span class="cred-bar__item cred-bar__item--uei">UEI: G2KAMM3WL3A3</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════ WHAT WE DO ═══════════════ -->
+    <section class="section section--white">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">What We Do</span>
+                <h2 class="section__title">Learning That Works Across Every Level</h2>
+                <p class="section__subtitle">TLB serves four distinct audiences — each with a dedicated set of programs, services, and The Learning Box tailored to their context.</p>
+            </div>
+            <div class="pillars-grid">
+                <!-- Pillar 1: Students -->
+                <article class="pillar-card" onclick="window.location.href='programs.html'">
+                    <div class="pillar-card__header">
+                        <span class="pillar-card__number">01</span>
+                        <div class="pillar-card__header-content">
+                            <span class="pillar-card__audience">For Students · Grades 9–12</span>
+                            <h3 class="pillar-card__title">Student Programs</h3>
+                            <p class="pillar-card__hook">Three cohort-based programs that develop the skills students actually need — AI fluency, self-leadership, and career direction.</p>
+                        </div>
+                    </div>
+                    <div class="pillar-card__body">
+                        <ul class="pillar-card__bullets">
+                            <li>AI Advantage — AI literacy and digital intelligence</li>
+                            <li>Built to Lead — leadership skills and self-management</li>
+                            <li>Career Launchpad — career and workforce readiness</li>
+                            <li>Every student receives The Learning Box</li>
+                            <li>Virtual · Cohort-based · Licensed school programs available</li>
+                        </ul>
+                        <span class="pillar-card__cta">Explore Student Programs →</span>
+                    </div>
+                </article>
+
+                <!-- Pillar 2: Educators -->
+                <article class="pillar-card pillar-card--green" onclick="window.location.href='educators.html'">
+                    <div class="pillar-card__header">
+                        <span class="pillar-card__number">02</span>
+                        <div class="pillar-card__header-content">
+                            <span class="pillar-card__audience">For Educators · K–12 and Beyond</span>
+                            <h3 class="pillar-card__title">Educator Development</h3>
+                            <p class="pillar-card__hook">Two professional development programs for educators who want to build real instructional capacity — not just collect credit hours.</p>
+                        </div>
+                    </div>
+                    <div class="pillar-card__body">
+                        <ul class="pillar-card__bullets">
+                            <li>AI in Education: From Confusion to Confidence</li>
+                            <li>Design for Learning — student engagement and learning systems</li>
+                            <li>TRANSFORM Method adapted for classroom implementation</li>
+                            <li>Every educator receives The Learning Box</li>
+                            <li>Half-day · Full-day · Multi-session series · On-site or virtual</li>
+                        </ul>
+                        <span class="pillar-card__cta">Explore Educator PD →</span>
+                    </div>
+                </article>
+
+                <!-- Pillar 3: Higher Ed -->
+                <article class="pillar-card" onclick="window.location.href='higher-ed.html'">
+                    <div class="pillar-card__header">
+                        <span class="pillar-card__number">03</span>
+                        <div class="pillar-card__header-content">
+                            <span class="pillar-card__audience">For Colleges & Universities</span>
+                            <h3 class="pillar-card__title">Higher Education</h3>
+                            <p class="pillar-card__hook">Doctoral-level curriculum expertise and practical implementation experience — for institutions ready to build what's next.</p>
+                        </div>
+                    </div>
+                    <div class="pillar-card__body">
+                        <ul class="pillar-card__bullets">
+                            <li>Curriculum development and course design</li>
+                            <li>Faculty development and learning innovation</li>
+                            <li>Student success program design</li>
+                            <li>Adjunct and visiting faculty engagements available</li>
+                            <li>The Learning Box included in every engagement</li>
+                        </ul>
+                        <span class="pillar-card__cta">Explore Higher Ed Services →</span>
+                    </div>
+                </article>
+
+                <!-- Pillar 4: Government -->
+                <article class="pillar-card pillar-card--green" onclick="window.location.href='government.html'">
+                    <div class="pillar-card__header">
+                        <span class="pillar-card__number">04</span>
+                        <div class="pillar-card__header-content">
+                            <span class="pillar-card__audience">For Government & Institutions · WOSB · MBE · SAM.gov</span>
+                            <h3 class="pillar-card__title">Government & Institutional</h3>
+                            <p class="pillar-card__hook">A certified prime and subcontractor delivering training design, workforce development, and technical assistance at the federal, state, and international level.</p>
+                        </div>
+                    </div>
+                    <div class="pillar-card__body">
+                        <ul class="pillar-card__bullets">
+                            <li>Training design and curriculum development</li>
+                            <li>Workforce development programs</li>
+                            <li>Technical assistance and capacity building</li>
+                            <li>International education and development consulting</li>
+                            <li>UEI: G2KAMM3WL3A3 · Active SAM.gov registration</li>
+                        </ul>
+                        <span class="pillar-card__cta">View Contractor Profile →</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ TRANSFORM METHOD ═══════════════ -->
+    <section class="transform-section">
+        <div class="transform-section__bg"></div>
+        <div class="transform-section__image" aria-hidden="true"></div>
+        <div class="container">
+            <div class="transform-grid">
+                <div class="transform-grid__left">
+                    <span class="section__label section__label--light">Our Framework</span>
+                    <div class="transform-grid__title">TRANS<br>FORM</div>
+                    <p class="transform-grid__sub">TLB's proprietary method — applied consistently across every program, engagement, and partnership.</p>
+                    <a href="about.html" class="btn btn--orange-outline">Learn More About the Method</a>
+                </div>
+                <div class="transform-grid__right">
+                    <div class="transform-row"><span class="transform-row__letter">T</span><span class="transform-row__word">Think Critically</span><span class="transform-row__desc">Examine ideas, challenge assumptions, reason with evidence</span></div>
+                    <div class="transform-row"><span class="transform-row__letter">R</span><span class="transform-row__word">Reflect Deeply</span><span class="transform-row__desc">Self-awareness and honest reflection as the foundation of growth</span></div>
+                    <div class="transform-row"><span class="transform-row__letter">A</span><span class="transform-row__word">Act Intentionally</span><span class="transform-row__desc">Move from insight to action with purpose and clarity</span></div>
+                    <div class="transform-row"><span class="transform-row__letter">N</span><span class="transform-row__word">Navigate Challenges</span><span class="transform-row__desc">Build resilience and problem-solving capacity</span></div>
+                    <div class="transform-row"><span class="transform-row__letter">S</span><span class="transform-row__word">Strengthen Skills</span><span class="transform-row__desc">Develop practical, lasting capability across contexts</span></div>
+                    <div class="transform-row"><span class="transform-row__letter">F</span><span class="transform-row__word">Focus on Growth</span><span class="transform-row__desc">Orient every decision toward continuous, measurable progress</span></div>
+                    <div class="transform-row"><span class="transform-row__letter">O</span><span class="transform-row__word">Own Your Journey</span><span class="transform-row__desc">Take full responsibility for learning, outcomes, and direction</span></div>
+                    <div class="transform-row"><span class="transform-row__letter">R</span><span class="transform-row__word">Rise with Confidence</span><span class="transform-row__desc">Step into roles and opportunities with preparation and presence</span></div>
+                    <div class="transform-row"><span class="transform-row__letter">M</span><span class="transform-row__word">Make Impact</span><span class="transform-row__desc">Apply learning to create value for self, community, and beyond</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ LEARNING BOX BANNER ═══════════════ -->
+    <section class="lb-banner">
+        <div class="container">
+            <div class="lb-banner__inner">
+                <div class="lb-banner__icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                        <rect x="4" y="8" width="40" height="32" rx="6" stroke="currentColor" stroke-width="3"/>
+                        <path d="M4 20h40" stroke="currentColor" stroke-width="3"/>
+                        <circle cx="24" cy="14" r="3" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div class="lb-banner__content">
+                    <span class="lb-banner__label">The Learning Box</span>
+                    <h3 class="lb-banner__title">Every learner receives The Learning Box</h3>
+                    <p class="lb-banner__text">A curated set of tools, workbooks, and resources tailored to each program — delivered digitally, physically, or both. The Learning Box is what learners take with them when the program ends. Every engagement. Every audience. Every time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ WHY TLB ═══════════════ -->
+    <section class="section section--cream">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Why TLB</span>
+                <h2 class="section__title">Built on Credentials. Driven by Impact.</h2>
+            </div>
+            <div class="why-grid">
+                <div class="why-item">
+                    <div class="why-item__icon">
+                        <svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="2"/><path d="M6 10l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <p class="why-item__text">Founded and led by Dr. Somachi Kachikwu, EdD, PMP — 20+ years in curriculum design, instructional systems, and education leadership</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-item__icon">
+                        <svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="2"/><path d="M6 10l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <p class="why-item__text">The TRANSFORM Method deployed across K–12, higher education, and government settings — one framework, every audience</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-item__icon">
+                        <svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="2"/><path d="M6 10l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <p class="why-item__text">International experience spanning Sub-Saharan Africa, the US, and multinational development organizations</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-item__icon">
+                        <svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="2"/><path d="M6 10l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <p class="why-item__text">WOSB and MBE certified — eligible for federal set-aside contracting through SAM.gov</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-item__icon">
+                        <svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="2"/><path d="M6 10l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <p class="why-item__text">Every learner receives The Learning Box — a curated toolkit tailored to their program and context</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-item__icon">
+                        <svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="2"/><path d="M6 10l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <p class="why-item__text">Evidence-informed design grounded in doctoral research on online professional development for educators</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+    <section class="section section--white">
+        <div class="testimonials__bg-image" aria-hidden="true"></div>
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Testimonials</span>
+                <h2 class="section__title">What Our Partners Say</h2>
+            </div>
+            <div class="testimonial-grid">
+                <blockquote class="testimonial-card">
+                    <div class="testimonial-card__quote-icon">"</div>
+                    <p class="testimonial-card__text">TLB delivers well-designed programs that are practical, scalable, and aligned with the realities educators face. The structure and implementation support make adoption seamless.</p>
+                    <footer class="testimonial-card__author">— Educator</footer>
+                </blockquote>
+                <blockquote class="testimonial-card">
+                    <div class="testimonial-card__quote-icon">"</div>
+                    <p class="testimonial-card__text">The depth of curriculum expertise Dr. K brings is rare. She understands both the learning science and the institutional realities that most consultants miss entirely.</p>
+                    <footer class="testimonial-card__author">— Higher Education Partner</footer>
+                </blockquote>
+                <blockquote class="testimonial-card">
+                    <div class="testimonial-card__quote-icon">"</div>
+                    <p class="testimonial-card__text">TLB's work goes beyond academic support. Their approach develops leadership, accountability, and future-ready skills that translate across every environment.</p>
+                    <footer class="testimonial-card__author">— Program Partner</footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ NEWSLETTER ═══════════════ -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter__inner">
+                <div class="newsletter__content">
+                    <h2 class="newsletter__title">What's Inside the Box</h2>
+                    <p class="newsletter__text">Practical insights on learning, leadership, AI in education, and workforce development — for educators, institutions, and practitioners. Delivered twice a month.</p>
+                </div>
+                <form class="newsletter__form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+                    <input type="email" class="newsletter__input" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn--primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand-col">
+                    <div class="footer__brand">learnwith<span class="footer__brand-accent">TLB</span></div>
+                    <p class="footer__tagline">The Learning Box International — transforming learning, developing leaders, and building capacity across students, educators, institutions, and government agencies.</p>
+                    <p class="footer__credentials">WOSB · MBE · SAM.gov Registered · UEI: G2KAMM3WL3A3</p>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__heading">Programs</h4>
+                    <a href="programs.html" class="footer__link">AI Advantage</a>
+                    <a href="programs.html" class="footer__link">Built to Lead</a>
+                    <a href="programs.html" class="footer__link">Career Launchpad</a>
+                    <a href="educators.html" class="footer__link">Educator PD</a>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__heading">Services</h4>
+                    <a href="higher-ed.html" class="footer__link">Higher Education</a>
+                    <a href="consulting.html" class="footer__link">General Consulting</a>
+                    <a href="government.html" class="footer__link">Government Contracting</a>
+                    <a href="gives-back.html" class="footer__link">TLB Gives Back</a>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__heading">Company</h4>
+                    <a href="about.html" class="footer__link">About Us</a>
+                    <a href="contact.html" class="footer__link">Contact Us</a>
+                    <a href="contact.html" class="footer__link">Capability Statement</a>
+                    <a href="https://coachingwithdrk.com" class="footer__link footer__link--external" target="_blank" rel="noopener">Coaching with Dr. K ↗</a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2025 The Learning Box International LLC. All rights reserved. Gaithersburg, Maryland.</p>
+                <p class="footer__coaching-note">1:1 coaching at <a href="https://coachingwithdrk.com" target="_blank" rel="noopener">coachingwithdrk.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

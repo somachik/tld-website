@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | learnwithTLB</title>
+    <meta name="description" content="Learn about Dr. Somachi Kachikwu and The Learning Box International — a woman-owned, minority-certified learning transformation organization.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" id="navbar">
+        <div class="nav__container">
+            <a href="index.html" class="nav__brand">
+                <span class="nav__brand-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                        <rect x="2" y="2" width="24" height="24" rx="5" stroke="currentColor" stroke-width="2.5"/>
+                        <path d="M8 14L12 18L20 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                learnwith<span class="nav__brand-accent">TLB</span>
+            </a>
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu">
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+            </button>
+            <div class="nav__menu" id="navMenu">
+                <div class="nav__links">
+                    <a href="index.html" class="nav__link">Home</a>
+                    <a href="about.html" class="nav__link active">About Us</a>
+                    <a href="programs.html" class="nav__link">Programs</a>
+                    <div class="nav__dropdown">
+                        <button class="nav__link nav__dropdown-toggle">Who We Serve
+                            <svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <div class="nav__dropdown-menu">
+                            <a href="programs.html" class="nav__dropdown-item">Students</a>
+                            <a href="educators.html" class="nav__dropdown-item">Educators</a>
+                            <a href="higher-ed.html" class="nav__dropdown-item">Higher Education</a>
+                            <a href="government.html" class="nav__dropdown-item">Government & Institutional</a>
+                        </div>
+                    </div>
+                    <div class="nav__dropdown">
+                        <button class="nav__link nav__dropdown-toggle">Consulting
+                            <svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <div class="nav__dropdown-menu">
+                            <a href="consulting.html" class="nav__dropdown-item">General Consulting</a>
+                            <a href="government.html" class="nav__dropdown-item">Government Contracting</a>
+                        </div>
+                    </div>
+                    <a href="gives-back.html" class="nav__link">TLB Gives Back</a>
+                    <a href="contact.html" class="nav__link nav__link--cta">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="hero" style="min-height:45vh; padding: calc(var(--nav-height) + 50px) 0 60px;">
+        <div class="hero__bg-image" aria-hidden="true" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); background-position: center 30%;"></div>
+        <div class="hero__overlay"></div>
+        <div class="hero__pattern"></div>
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="container" style="position:relative;z-index:2;">
+            <span class="hero__label fade-up">About Us</span>
+            <h1 class="hero__title fade-up fade-up--delay-1" style="font-size:clamp(2rem,4vw,3rem);">Learning Is Our Life's Work.<br>Transformation Is the Outcome.</h1>
+            <p class="hero__lead fade-up fade-up--delay-2" style="max-width:700px;">The Learning Box International was founded on a simple but powerful conviction: learning should be stimulating, practical, and relevant at every level.</p>
+        </div>
+    </section>
+
+    <!-- ABOUT CONTENT -->
+    <section class="section section--cream">
+        <div class="container">
+            <div class="about-split" style="display:grid;grid-template-columns:1fr 340px;gap:70px;align-items:start;">
+                <!-- Left Column -->
+                <div>
+                    <p class="section__subtitle" style="margin-bottom:28px;text-align:left;max-width:100%;">The Learning Box International was founded on a simple but powerful conviction: learning should be stimulating, practical, and relevant at every level — from a high school student building self-leadership, to a federal agency modernizing its workforce training, to a rural educator in Sub-Saharan Africa gaining access to quality professional development.</p>
+                    
+                    <p style="font-size:0.95rem;color:var(--mid);line-height:1.75;margin-bottom:20px;">TLB is not a tutoring company. It is not a test prep service. It is a <strong>learning transformation organization</strong> — and that distinction matters in every program we design, every partnership we build, and every learner we serve.</p>
+                    
+                    <p style="font-size:0.95rem;color:var(--mid);line-height:1.75;margin-bottom:40px;">TLB is a woman-owned, minority-certified learning and development consultancy. We design and deliver programs, curriculum, and consulting services for students, educators, institutions, and government clients. Every learner — regardless of audience or program — receives The Learning Box.</p>
+
+                    <div style="width:48px;height:3px;background:var(--orange);margin-bottom:24px;"></div>
+                    
+                    <h2 style="font-family:var(--font-serif);font-size:1.8rem;font-weight:700;margin-bottom:20px;">The TRANSFORM Method</h2>
+                    <p style="font-size:0.95rem;color:var(--mid);line-height:1.75;margin-bottom:28px;">TLB's singular proprietary framework. Applied across every program, every PD engagement, every consulting project. The TRANSFORM Method is the common thread that makes TLB's work coherent, scalable, and distinctive.</p>
+                    
+                    <div style="display:flex;flex-direction:column;gap:2px;margin-bottom:40px;">
+                        <div class="transform-row"><span class="transform-row__letter">T</span><span class="transform-row__word">Think Critically</span><span class="transform-row__desc">Examine ideas and reason with evidence</span></div>
+                        <div class="transform-row"><span class="transform-row__letter">R</span><span class="transform-row__word">Reflect Deeply</span><span class="transform-row__desc">Self-awareness as the foundation of growth</span></div>
+                        <div class="transform-row"><span class="transform-row__letter">A</span><span class="transform-row__word">Act Intentionally</span><span class="transform-row__desc">Move from insight to action with purpose</span></div>
+                        <div class="transform-row"><span class="transform-row__letter">N</span><span class="transform-row__word">Navigate Challenges</span><span class="transform-row__desc">Build resilience and problem-solving capacity</span></div>
+                        <div class="transform-row"><span class="transform-row__letter">S</span><span class="transform-row__word">Strengthen Skills</span><span class="transform-row__desc">Develop lasting, practical capability</span></div>
+                        <div class="transform-row"><span class="transform-row__letter">F</span><span class="transform-row__word">Focus on Growth</span><span class="transform-row__desc">Orient every decision toward progress</span></div>
+                        <div class="transform-row"><span class="transform-row__letter">O</span><span class="transform-row__word">Own Your Journey</span><span class="transform-row__desc">Full responsibility for learning and outcomes</span></div>
+                        <div class="transform-row"><span class="transform-row__letter">R</span><span class="transform-row__word">Rise with Confidence</span><span class="transform-row__desc">Step into opportunities with preparation</span></div>
+                        <div class="transform-row"><span class="transform-row__letter">M</span><span class="transform-row__word">Make Impact</span><span class="transform-row__desc">Apply learning to create value beyond self</span></div>
+                    </div>
+
+                    <div style="width:48px;height:3px;background:var(--orange);margin-bottom:24px;"></div>
+                    
+                    <h2 style="font-family:var(--font-serif);font-size:1.6rem;font-weight:700;margin-bottom:16px;">The Learning Box</h2>
+                    <p style="font-size:0.95rem;color:var(--mid);line-height:1.75;">Every TLB learner receives The Learning Box — a curated set of tools, workbooks, and resources tailored to their specific program. The format varies (digital, physical, or both) depending on the engagement. The commitment is the same: every learner leaves with something they can actually use.</p>
+                </div>
+
+              <!-- Right Column: Credentials Card -->
+<div style="background:var(--charcoal); border-radius:var(--radius-lg); overflow:hidden; position:sticky; top:calc(var(--nav-height) + 30px); color:var(--white);">
+    <!-- Profile Image -->
+    <img src="images/founder1.jpeg" alt="Dr. Somachi Kachikwu" style="width:100%; height:auto; display:block;" />
+
+    <div style="padding:36px;">
+        <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--orange); margin-bottom:18px;">Dr. Somachi Kachikwu</div>
+        <div style="font-family:var(--font-serif); font-size:1.3rem; color:var(--white); margin-bottom:6px;">The Learning Transformer</div>
+        <div style="font-size:0.85rem; color:rgba(255,255,255,0.5); margin-bottom:26px;">Founder & CEO</div>
+
+        <div style="display:flex; flex-direction:column; gap:1px;">
+            <div style="padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.07); font-size:0.86rem; color:rgba(255,255,255,0.7); display:flex; gap:10px; align-items:center;"><span style="width:6px; height:6px; border-radius:50%; background:var(--orange); flex-shrink:0;"></span>EdD — Doctor of Education</div>
+            <div style="padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.07); font-size:0.86rem; color:rgba(255,255,255,0.7); display:flex; gap:10px; align-items:center;"><span style="width:6px; height:6px; border-radius:50%; background:var(--orange); flex-shrink:0;"></span>PMP — Project Management Professional</div>
+            <div style="padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.07); font-size:0.86rem; color:rgba(255,255,255,0.7); display:flex; gap:10px; align-items:center;"><span style="width:6px; height:6px; border-radius:50%; background:var(--orange); flex-shrink:0;"></span>20+ Years Curriculum & Instructional Design</div>
+            <div style="padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.07); font-size:0.86rem; color:rgba(255,255,255,0.7); display:flex; gap:10px; align-items:center;"><span style="width:6px; height:6px; border-radius:50%; background:var(--orange); flex-shrink:0;"></span>WOSB — Woman-Owned Small Business</div>
+            <div style="padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.07); font-size:0.86rem; color:rgba(255,255,255,0.7); display:flex; gap:10px; align-items:center;"><span style="width:6px; height:6px; border-radius:50%; background:var(--orange); flex-shrink:0;"></span>MBE — Minority Business Enterprise</div>
+            <div style="padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.07); font-size:0.86rem; color:rgba(255,255,255,0.7); display:flex; gap:10px; align-items:center;"><span style="width:6px; height:6px; border-radius:50%; background:var(--orange); flex-shrink:0;"></span>SAM.gov Registered · UEI: G2KAMM3WL3A3</div>
+            <div style="padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.07); font-size:0.86rem; color:rgba(255,255,255,0.7); display:flex; gap:10px; align-items:center;"><span style="width:6px; height:6px; border-radius:50%; background:var(--orange); flex-shrink:0;"></span>Phoenix TS — Director, Curriculum</div>
+            <div style="padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.07); font-size:0.86rem; color:rgba(255,255,255,0.7); display:flex; gap:10px; align-items:center;"><span style="width:6px; height:6px; border-radius:50%; background:var(--orange); flex-shrink:0;"></span>Chemonics International</div>
+            <div style="padding:13px 0; font-size:0.86rem; color:rgba(255,255,255,0.7); display:flex; gap:10px; align-items:center;"><span style="width:6px; height:6px; border-radius:50%; background:var(--orange); flex-shrink:0;"></span>George Washington University</div>
+        </div>
+
+        <a href="contact.html" class="btn btn--primary" style="display:block; text-align:center; margin-top:24px;">Work With Dr. K</a>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand-col">
+                    <div class="footer__brand">learnwith<span class="footer__brand-accent">TLB</span></div>
+                    <p class="footer__tagline">The Learning Box International — transforming learning, developing leaders, and building capacity.</p>
+                    <p class="footer__credentials">WOSB · MBE · SAM.gov Registered · UEI: G2KAMM3WL3A3</p>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__heading">Programs</h4>
+                    <a href="programs.html" class="footer__link">AI Advantage</a>
+                    <a href="programs.html" class="footer__link">Built to Lead</a>
+                    <a href="programs.html" class="footer__link">Career Launchpad</a>
+                    <a href="educators.html" class="footer__link">Educator PD</a>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__heading">Services</h4>
+                    <a href="higher-ed.html" class="footer__link">Higher Education</a>
+                    <a href="consulting.html" class="footer__link">General Consulting</a>
+                    <a href="government.html" class="footer__link">Government Contracting</a>
+                    <a href="gives-back.html" class="footer__link">TLB Gives Back</a>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__heading">Company</h4>
+                    <a href="about.html" class="footer__link">About Us</a>
+                    <a href="contact.html" class="footer__link">Contact Us</a>
+                    <a href="contact.html" class="footer__link">Capability Statement</a>
+                    <a href="https://coachingwithdrk.com" class="footer__link footer__link--external" target="_blank" rel="noopener">Coaching with Dr. K ↗</a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© <span data-year>2025</span> The Learning Box International LLC. All rights reserved. Gaithersburg, Maryland.</p>
+                <p class="footer__coaching-note">1:1 coaching at <a href="https://coachingwithdrk.com" target="_blank" rel="noopener">coachingwithdrk.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

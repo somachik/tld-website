@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | learnwithTLB</title>
+    <meta name="description" content="Get in touch with The Learning Box International — student enrollment, educator PD proposals, consulting inquiries, or government contracting.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" id="navbar">
+        <div class="nav__container">
+            <a href="index.html" class="nav__brand">
+                <span class="nav__brand-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="2" y="2" width="24" height="24" rx="5" stroke="currentColor" stroke-width="2.5"/><path d="M8 14L12 18L20 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                learnwith<span class="nav__brand-accent">TLB</span>
+            </a>
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu">
+                <span class="nav__toggle-bar"></span><span class="nav__toggle-bar"></span><span class="nav__toggle-bar"></span>
+            </button>
+            <div class="nav__menu" id="navMenu">
+                <div class="nav__links">
+                    <a href="index.html" class="nav__link">Home</a>
+                    <a href="about.html" class="nav__link">About Us</a>
+                    <a href="programs.html" class="nav__link">Programs</a>
+                    <div class="nav__dropdown">
+                        <button class="nav__link nav__dropdown-toggle">Who We Serve<svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                        <div class="nav__dropdown-menu"><a href="programs.html" class="nav__dropdown-item">Students</a><a href="educators.html" class="nav__dropdown-item">Educators</a><a href="higher-ed.html" class="nav__dropdown-item">Higher Education</a><a href="government.html" class="nav__dropdown-item">Government & Institutional</a></div>
+                    </div>
+                    <div class="nav__dropdown">
+                        <button class="nav__link nav__dropdown-toggle">Consulting<svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                        <div class="nav__dropdown-menu"><a href="consulting.html" class="nav__dropdown-item">General Consulting</a><a href="government.html" class="nav__dropdown-item">Government Contracting</a></div>
+                    </div>
+                    <a href="gives-back.html" class="nav__link">TLB Gives Back</a>
+                    <a href="contact.html" class="nav__link nav__link--cta active">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="hero hero--contact" style="min-height:35vh;padding:calc(var(--nav-height) + 40px) 0 50px;">
+    <div class="hero__bg-image" aria-hidden="true"></div>
+    <div class="hero__overlay"></div>
+        <div class="hero__pattern"></div>
+        <div class="container" style="position:relative;z-index:2;">
+            <span class="hero__label fade-up">Contact Us</span>
+            <h1 class="hero__title fade-up fade-up--delay-1" style="font-size:clamp(1.8rem,3vw,2.4rem);">Let's Start the Conversation</h1>
+            <p class="hero__lead fade-up fade-up--delay-2">Every TLB relationship starts here. Tell us what you're looking for and we'll respond within 1–2 business days.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM + INFO -->
+    <section class="section section--cream">
+        <div class="container">
+            <div style="display:grid;grid-template-columns:1fr 360px;gap:48px;align-items:start;">
+                <!-- Form -->
+                <div style="background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);padding:40px;" class="contact-form">
+                    <h2 style="font-family:var(--font-serif);font-size:1.6rem;margin-bottom:24px;">Get in Touch</h2>
+                    <form onsubmit="event.preventDefault(); alert('Message sent! We will respond shortly.');" style="display:flex;flex-direction:column;gap:18px;">
+                        <div>
+                            <label style="display:block;font-size:0.75rem;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--dark);margin-bottom:6px;">Name</label>
+                            <input type="text" placeholder="Your full name" required style="width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:6px;font-family:var(--font-sans);">
+                        </div>
+                        <div>
+                            <label style="display:block;font-size:0.75rem;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--dark);margin-bottom:6px;">Email</label>
+                            <input type="email" placeholder="you@example.com" required style="width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:6px;font-family:var(--font-sans);">
+                        </div>
+                        <div>
+                            <label style="display:block;font-size:0.75rem;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--dark);margin-bottom:6px;">I am a</label>
+                            <select style="width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:6px;font-family:var(--font-sans);">
+                                <option>Parent or student</option>
+                                <option>Educator or school administrator</option>
+                                <option>Higher education partner</option>
+                                <option>Government or institutional client</option>
+                                <option>Corporate or nonprofit organization</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label style="display:block;font-size:0.75rem;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--dark);margin-bottom:6px;">Message</label>
+                            <textarea rows="5" placeholder="Tell us what you're looking for..." style="width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:6px;font-family:var(--font-sans);resize:vertical;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Sidebar Info -->
+                <div style="display:flex;flex-direction:column;gap:20px;">
+                    <div style="background:var(--white);border:1px solid var(--border);border-radius:8px;padding:24px;border-top:3px solid var(--orange);">
+                        <h3 style="font-size:1rem;margin-bottom:8px;">Student Programs</h3>
+                        <p style="font-size:0.85rem;color:var(--mid);">AI Advantage · Built to Lead · Career Launchpad<br>Cohort enrollment & school licensing</p>
+                    </div>
+                    <div style="background:var(--white);border:1px solid var(--border);border-radius:8px;padding:24px;border-top:3px solid var(--orange);">
+                        <h3 style="font-size:1rem;margin-bottom:8px;">Educator PD</h3>
+                        <p style="font-size:0.85rem;color:var(--mid);">AI in Education · Design for Learning<br>PD proposals, school & district inquiries</p>
+                    </div>
+                    <div style="background:var(--white);border:1px solid var(--border);border-radius:8px;padding:24px;border-top:3px solid var(--green);">
+                        <h3 style="font-size:1rem;margin-bottom:8px;">Consulting & Higher Ed</h3>
+                        <p style="font-size:0.85rem;color:var(--mid);">Curriculum development, faculty collaboration, workshop series, retainer engagements</p>
+                    </div>
+                    <div style="background:var(--white);border:1px solid var(--border);border-radius:8px;padding:24px;border-top:3px solid var(--green);">
+                        <h3 style="font-size:1rem;margin-bottom:8px;">Government Contracting</h3>
+                        <p style="font-size:0.85rem;color:var(--mid);">Teaming opportunities, capability statement, procurement inquiries<br><strong style="color:var(--orange);">UEI: G2KAMM3WL3A3</strong></p>
+                    </div>
+                    <div style="padding:20px;background:var(--orange-light);border-radius:8px;font-size:0.85rem;color:var(--mid);text-align:center;">
+                        <strong style="color:var(--orange);">Looking for coaching?</strong><br>
+                        1:1 coaching with Dr. K at <a href="https://coachingwithdrk.com" style="color:var(--orange);font-weight:600;">coachingwithdrk.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand-col"><div class="footer__brand">learnwith<span class="footer__brand-accent">TLB</span></div><p class="footer__tagline">Transforming learning, developing leaders, and building capacity.</p></div>
+                <div class="footer__col"><h4 class="footer__heading">Programs</h4><a href="programs.html" class="footer__link">Student Programs</a><a href="educators.html" class="footer__link">Educator PD</a></div>
+                <div class="footer__col"><h4 class="footer__heading">Services</h4><a href="higher-ed.html" class="footer__link">Higher Education</a><a href="consulting.html" class="footer__link">General Consulting</a><a href="government.html" class="footer__link">Government Contracting</a><a href="gives-back.html" class="footer__link">TLB Gives Back</a></div>
+                <div class="footer__col"><h4 class="footer__heading">Company</h4><a href="about.html" class="footer__link">About Us</a><a href="contact.html" class="footer__link">Contact Us</a></div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© <span data-year>2025</span> The Learning Box International LLC. All rights reserved.</p>
+                <p class="footer__coaching-note">1:1 coaching at <a href="https://coachingwithdrk.com" target="_blank" rel="noopener">coachingwithdrk.com</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
