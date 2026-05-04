@@ -151,7 +151,7 @@ textarea {
     top: 0;
     left: 0;
     right: 0;
-    z-index: 1000;
+    z-index: 1001;
     background: rgba(28, 28, 30, 0.92);
     backdrop-filter: blur(20px) saturate(180%);
     -webkit-backdrop-filter: blur(20px) saturate(180%);
@@ -304,9 +304,9 @@ textarea {
 
 .nav__dropdown-menu {
     position: absolute;
-    top: calc(100% + 10px);
+    /* top: calc(100% + 10px); */
     left: 0;
-    background: var(--charcoal);
+    /* background: var(--charcoal); */
     border: 1px solid rgba(232, 101, 10, 0.25);
     border-radius: var(--radius-md);
     min-width: 240px;
@@ -1565,64 +1565,145 @@ textarea {
 
     .nav__menu {
         position: fixed;
-        top: 0;
+        top: var(--nav-height);
         left: 0;
         right: 0;
         bottom: 0;
         background: var(--charcoal);
+        display: flex;
         flex-direction: column;
-        justify-content: center;
-        align-items: center;
+        justify-content: flex-start;
+        align-items: stretch;
         opacity: 0;
         pointer-events: none;
-        transition: opacity var(--duration-base) var(--ease-out);
-        z-index: 1000;
+        visibility: hidden;
+        transition: opacity var(--duration-base) var(--ease-out), visibility var(--duration-base) var(--ease-out);
+        z-index: 999;
+        width: 100%;
+        height: calc(100vh - var(--nav-height));
+        overflow-y: auto;
+        padding-top: 0;
     }
 
     .nav__menu--open {
         opacity: 1;
         pointer-events: auto;
+        visibility: visible;
     }
 
     .nav__links {
+        display: flex;
         flex-direction: column;
-        align-items: center;
-        gap: 8px;
+        align-items: stretch;
+        gap: 0;
+        width: 100%;
+        height: auto;
     }
 
     .nav__link {
         font-size: 1rem;
-        padding: 12px 20px;
+        padding: 14px 20px;
+        text-align: center;
+        width: 100%;
+        border-radius: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 44px;
+        color: rgba(255, 255, 255, 0.75);
+        white-space: normal;
+        background: none;
+        border: none;
+    }
+
+    .nav__link:hover,
+    .nav__link.active {
+        color: var(--orange);
+        background: rgba(232, 101, 10, 0.1);
     }
 
     .nav__link--cta {
         font-size: 1rem;
-        padding: 14px 28px !important;
+        padding: 12px 20px !important;
+        margin: 12px 20px !important;
+        border-radius: var(--radius-sm);
+        background: var(--orange) !important;
+        color: var(--white) !important;
+        font-weight: 600;
+    }
+
+    .nav__link--cta:hover {
+        background: var(--orange-dark) !important;
+    }
+
+    .nav__dropdown {
+        width: 100%;
+    }
+
+    .nav__dropdown-toggle {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        min-height: 44px;
+        padding: 14px 20px;
+        color: rgba(255, 255, 255, 0.75);
+        background: none;
+        border: none;
+        cursor: pointer;
     }
 
     .nav__dropdown-menu {
         position: static;
-        background: transparent;
+        background: rgba(255, 255, 255, 0.05);
         border: none;
         box-shadow: none;
-        padding: 4px 0;
+        padding: 0;
         display: none;
         text-align: center;
+        width: 100%;
+        margin-top: 4px;
     }
 
     .nav__dropdown--open .nav__dropdown-menu {
         display: block;
     }
 
-    /* Remove the bridge on mobile because we're using click toggles */
-    .nav__dropdown::after {
-        display: none;
+    .nav__chevron {
+        transition: transform var(--duration-fast) var(--ease-out);
+    }
+
+    .nav__dropdown--open .nav__chevron {
+        transform: rotate(180deg);
     }
 
     .nav__dropdown-item {
         color: rgba(255, 255, 255, 0.6);
-        padding: 8px 16px;
+        padding: 12px 20px;
         font-size: 0.9rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        text-align: center;
+        min-height: 40px;
+        background: rgba(255, 255, 255, 0.02);
+    }
+
+    .nav__dropdown-item:hover {
+        background: rgba(232, 101, 10, 0.1);
+        color: var(--orange);
+    }
+
+    .nav__dropdown-item:hover {
+        background: rgba(232, 101, 10, 0.1);
+        color: var(--orange);
+    }
+
+    /* Remove the bridge on mobile because we're using click toggles */
+    .nav__dropdown::after {
+        display: none;
     }
 
     .container {
@@ -1827,48 +1908,48 @@ textarea {
         text-align: center;
         width: 100%;
     }
-    
+
     .footer__sep {
         display: none;
     }
 
-        /* Mobile menu background – light orange overlay */
-        .nav__menu {
-            background: var(--orange-light);
-            /* #FFF0E6 */
-        }
-    
-        /* Override link colors for contrast on light background */
-        .nav__menu .nav__link {
-            color: var(--charcoal);
-            font-weight: 600;
-        }
-    
-        .nav__menu .nav__link:hover,
-        .nav__menu .nav__link.active {
-            color: var(--orange);
-            background: rgba(232, 101, 10, 0.08);
-        }
-    
-        .nav__menu .nav__link--cta {
-            background: var(--orange) !important;
-            color: var(--white) !important;
-        }
-    
-        .nav__menu .nav__link--cta:hover {
-            background: var(--orange-dark) !important;
-            color: var(--white) !important;
-        }
-    
-        .nav__menu .nav__dropdown-item {
-            color: var(--mid);
-        }
-    
-        .nav__menu .nav__dropdown-item:hover {
-            color: var(--orange);
-            background: rgba(232, 101, 10, 0.06);
-        }
+    /* Mobile menu background – light orange overlay */
+    .nav__menu {
+        background: var(--orange-light);
+        /* #FFF0E6 */
     }
+
+    /* Override link colors for contrast on light background */
+    .nav__menu .nav__link {
+        color: var(--charcoal);
+        font-weight: 600;
+    }
+
+    .nav__menu .nav__link:hover,
+    .nav__menu .nav__link.active {
+        color: var(--orange);
+        background: rgba(232, 101, 10, 0.08);
+    }
+
+    .nav__menu .nav__link--cta {
+        background: var(--orange) !important;
+        color: var(--white) !important;
+    }
+
+    .nav__menu .nav__link--cta:hover {
+        background: var(--orange-dark) !important;
+        color: var(--white) !important;
+    }
+
+    .nav__menu .nav__dropdown-item {
+        color: var(--mid);
+    }
+
+    .nav__menu .nav__dropdown-item:hover {
+        color: var(--orange);
+        background: rgba(232, 101, 10, 0.06);
+    }
+}
 
 
 /* Small Mobile (≤400px) */
@@ -1918,7 +1999,7 @@ textarea {
     }
 
     .pillar-card__number {
- 
+
         font-size: 2rem;
     }
 }
