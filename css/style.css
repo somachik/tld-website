@@ -551,8 +551,8 @@ textarea {
 }
 
 .hero__card--3 {
-    bottom: 20px;
-    right: 30px;
+    bottom: 10px;
+    right: 20px;
     width: 210px;
 }
 
@@ -989,7 +989,7 @@ textarea {
 
 .transform-grid__title {
     font-family: var(--font-serif);
-    font-size: clamp(3.5rem, 6vw, 5.5rem);
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
     font-weight: 800;
     color: var(--orange);
     letter-spacing: -0.03em;
@@ -1420,8 +1420,8 @@ textarea {
     }
 
     .hero__card--3 {
-        bottom: 10px;
-        right: 5%;
+        bottom: 5px;
+        right: 2%;
         width: 180px;
     }
 
@@ -1447,7 +1447,7 @@ textarea {
     }
 
     .transform-grid__title {
-        font-size: clamp(2.5rem, 5vw, 3.5rem);
+        font-size: clamp(1.5rem, 3vw, 2.5rem);
     }
 
     .transform-row {
@@ -1691,7 +1691,7 @@ textarea {
     }
 
     .transform-grid__title {
-        font-size: 2.5rem;
+        font-size: 1.5rem;
     }
 
     .transform-row {
@@ -1766,7 +1766,45 @@ textarea {
         flex-direction: column;
         text-align: center;
     }
-}
+
+        /* Mobile menu background – light orange overlay */
+        .nav__menu {
+            background: var(--orange-light);
+            /* #FFF0E6 */
+        }
+    
+        /* Override link colors for contrast on light background */
+        .nav__menu .nav__link {
+            color: var(--charcoal);
+            font-weight: 600;
+        }
+    
+        .nav__menu .nav__link:hover,
+        .nav__menu .nav__link.active {
+            color: var(--orange);
+            background: rgba(232, 101, 10, 0.08);
+        }
+    
+        .nav__menu .nav__link--cta {
+            background: var(--orange) !important;
+            color: var(--white) !important;
+        }
+    
+        .nav__menu .nav__link--cta:hover {
+            background: var(--orange-dark) !important;
+            color: var(--white) !important;
+        }
+    
+        .nav__menu .nav__dropdown-item {
+            color: var(--mid);
+        }
+    
+        .nav__menu .nav__dropdown-item:hover {
+            color: var(--orange);
+            background: rgba(232, 101, 10, 0.06);
+        }
+    }
+
 
 /* Small Mobile (≤400px) */
 @media (max-width: 400px) {
