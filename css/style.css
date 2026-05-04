@@ -497,7 +497,7 @@ textarea {
     font-weight: 600;
     letter-spacing: 0.16em;
     text-transform: uppercase;
-    color: var(--orange-mid);
+    color: var(--orange);
     margin-bottom: 16px;
     padding: 6px 14px;
     border: 1px solid rgba(232, 101, 10, 0.25);
@@ -521,7 +521,7 @@ textarea {
 .hero__lead {
     font-size: 1.1rem;
     font-weight: 300;
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(255, 255, 255, 0.928);
     line-height: 1.75;
     margin-bottom: 40px;
     max-width: 560px;
@@ -1018,7 +1018,7 @@ textarea {
 
 .transform-grid__sub {
     font-size: 0.88rem;
-    color: rgba(255, 255, 255, 0.45);
+    color: rgba(255, 255, 255, 0.928);
     line-height: 1.7;
     font-weight: 300;
     margin-bottom: 28px;
@@ -1066,7 +1066,7 @@ textarea {
     background: rgba(255, 255, 255, 0.03);
     padding: 14px 20px;
     font-size: 0.84rem;
-    color: rgba(255, 255, 255, 0.5);
+    color: rgba(255, 255, 255, 0.928);
     display: flex;
     align-items: center;
     border-left: 1px solid rgba(255, 255, 255, 0.05);
@@ -1385,7 +1385,7 @@ textarea {
     align-items: center;
     gap: 15px;
     font-size: 0.85rem;
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(255, 255, 255, 0.928);
 }
 
 .footer__contact-details a {
@@ -1693,7 +1693,7 @@ textarea {
     }
 
     .nav__dropdown-item {
-        color: rgba(255, 255, 255, 0.6);
+        color: rgba(255, 255, 255, 0.928);
         padding: 12px 20px;
         font-size: 0.9rem;
         display: flex;
