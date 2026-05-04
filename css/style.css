@@ -1729,6 +1729,42 @@ textarea {
     .hero__card--1 {
         top: 5px;
         right: 5%;
+    }
+
+    .competency-grid {
+        grid-template-columns: 1fr !important;
+        gap: 16px !important;
+    }
+
+    .about-split {
+        grid-template-columns: 1fr !important;
+        gap: 32px !important;
+    }
+
+    .about-split>div:last-child {
+        position: static !important;
+        order: -1;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: calc(var(--nav-height) + 30px) 0 60px;
+    }
+
+    .hero__container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .hero__visual {
+        height: 220px;
+        order: -1;
+        display: none;
+    }
+
+    .hero__card--1 {
+        top: 5px;
+        right: 5%;
         width: 140px;
         padding: 14px;
     }

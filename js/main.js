@@ -17,8 +17,8 @@ document.addEventListener('DOMContentLoaded', function () {
             document.body.style.overflow = isOpen ? 'hidden' : '';
         });
 
-        // Close menu when a nav link is clicked
-        navMenu.querySelectorAll('.nav__link, .nav__dropdown-item').forEach(link => {
+        // Close menu when a nav link is clicked (but not dropdown toggles)
+        navMenu.querySelectorAll('.nav__link:not(.nav__dropdown-toggle), .nav__dropdown-item').forEach(link => {
             link.addEventListener('click', function () {
                 navMenu.classList.remove('nav__menu--open');
                 navToggle.classList.remove('nav__toggle--open');
