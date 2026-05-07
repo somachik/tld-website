@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meet the Founder — The Learning Box International</title>
+  <meta name="description"
+    content="Learn about Dr. Somachi Kachikwu and The Learning Box International — a woman-owned, minority-certified learning transformation organization.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon/2.Logo.No.Background.png">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://learnwithtlb.com/tlb-meet-the-founder.html">
+  <meta property="og:title" content="Meet the Founder | learnwithTLB">
+  <meta property="og:description"
+    content="Learn about Dr. Somachi Kachikwu and The Learning Box International — a woman-owned, minority-certified learning transformation organization.">
+  <meta property="og:image" content="favicon/Logo.White.Background.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://learnwithtlb.com/tlb-meet-the-founder.html">
+  <meta property="twitter:title" content="Meet the Founder | learnwithTLB">
+  <meta property="twitter:description"
+    content="Learn about Dr. Somachi Kachikwu and The Learning Box International — a woman-owned, minority-certified learning transformation organization.">
+  <meta property="twitter:image" content="favicon/Logo.White.Background.png">
+
+  <style>
+    :root {
+      --orange: #E8650A;
+      --green: #2E7D32;
+      --green-light: #4CAF50;
+      --cream: #FAF7F2;
+      --charcoal: #1C1C1C;
+      --mid: #4A4A4A;
+      --light-border: #E5DED4;
+      --orange-pale: #FDF0E6;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--cream);
+      font-family: 'DM Sans', sans-serif;
+      color: var(--charcoal);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 100vh;
+      /* padding-top: calc(var(--nav-height) + 16px); */
+      overflow: hidden;
+    }
+
+    .hero-image-col {
+      position: relative;
+      background: var(--green);
+      overflow: hidden;
+      height: 100%;
+    }
+
+    /* .hero-image-col::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(46, 125, 50, 0.15) 0%, rgba(232, 101, 10, 0.08) 100%);
+      z-index: 1;
+    }
+
+    .hero-photo-placeholder {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: grayscale(8%);
+    } */
+
+    /* Decorative vertical text */
+    .vertical-label {
+      position: absolute;
+      bottom: 48px;
+      left: -4px;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      transform: rotate(180deg);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.55);
+      z-index: 2;
+    }
+
+    /* Orange accent bar */
+    .hero-image-col .accent-bar {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 6px;
+      height: 100%;
+      background: var(--orange);
+      z-index: 3;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 64px 80px 72px;
+      position: relative;
+      height: 100%;
+      background: var(--cream);
+    }
+
+    .eyebrow {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .eyebrow::before {
+      content: '';
+      width: 32px;
+      height: 2px;
+      background: var(--orange);
+      display: block;
+      flex-shrink: 0;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(42px, 5vw, 62px);
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--charcoal);
+      margin-bottom: 8px;
+    }
+
+    .name-credential {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: var(--mid);
+      margin-bottom: 32px;
+    }
+
+    .title-badge {
+      display: inline-block;
+      background: var(--orange-pale);
+      border-left: 3px solid var(--orange);
+      color: var(--orange);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 18px;
+      margin-bottom: 36px;
+      letter-spacing: 0.05em;
+    }
+
+    .hero-intro {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.6;
+      color: var(--mid);
+      max-width: 480px;
+      margin-bottom: 40px;
+      border-left: none;
+    }
+
+    .credential-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border: 1.5px solid var(--green);
+      color: var(--green);
+      border-radius: 100px;
+    }
+
+    /* ── BIO BODY ── */
+    .bio-section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 100px 48px;
+    }
+
+    .bio-grid {
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .bio-text p {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 16px;
+      line-height: 1.85;
+      color: var(--mid);
+      margin-bottom: 24px;
+    }
+
+    .bio-text p:first-of-type {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 21px;
+      font-weight: 400;
+      line-height: 1.7;
+      color: var(--charcoal);
+    }
+
+    .bio-text .highlight {
+      color: var(--orange);
+      font-weight: 600;
+    }
+
+    .bio-text .green-highlight {
+      color: var(--green);
+      font-weight: 600;
+    }
+
+    .pull-quote {
+      border-top: 3px solid var(--orange);
+      padding-top: 28px;
+      margin: 48px 0;
+    }
+
+    .pull-quote blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      font-style: italic;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--charcoal);
+    }
+
+    /* ── SIDEBAR ── */
+    .sidebar {
+      position: sticky;
+      top: 48px;
+    }
+
+    .sidebar-card {
+      background: white;
+      border: 1px solid var(--light-border);
+      padding: 36px 32px;
+      margin-bottom: 24px;
+    }
+
+    .sidebar-card h3 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--light-border);
+    }
+
+    .edu-item {
+      margin-bottom: 18px;
+    }
+
+    .edu-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .edu-degree {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--charcoal);
+      line-height: 1.4;
+    }
+
+    .edu-institution {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--mid);
+      margin-top: 2px;
+    }
+
+    .cert-list {
+      list-style: none;
+    }
+
+    .cert-list li {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      color: var(--mid);
+      padding: 8px 0;
+      border-bottom: 1px solid var(--light-border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      line-height: 1.4;
+    }
+
+    .cert-list li:last-child {
+      border-bottom: none;
+    }
+
+    .cert-list li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      background: var(--orange);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    /* ── IMPACT STRIP ── */
+    .impact-strip {
+      background: var(--green);
+      padding: 72px 48px;
+    }
+
+    .impact-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .impact-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.6);
+      margin-bottom: 48px;
+    }
+
+    .impact-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .stat-block {
+      background: var(--green);
+      padding: 40px 32px;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 52px;
+      font-weight: 700;
+      color: white;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .stat-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.7);
+      letter-spacing: 0.05em;
+      line-height: 1.5;
+    }
+
+    /* ── BEYOND THE TITLE ── */
+    .beyond-section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 100px 48px;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .beyond-label-col {
+      position: sticky;
+      top: 48px;
+    }
+
+    .section-heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 44px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--charcoal);
+      margin-bottom: 16px;
+    }
+
+    .section-heading span {
+      color: var(--orange);
+    }
+
+    .section-sub {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      color: var(--mid);
+      line-height: 1.7;
+    }
+
+    .beyond-content p {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 16px;
+      line-height: 1.85;
+      color: var(--mid);
+      margin-bottom: 24px;
+    }
+
+    /* ── ROLES GRID ── */
+    .roles-section {
+      background: var(--charcoal);
+      padding: 80px 48px;
+    }
+
+    .roles-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .roles-eyebrow {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 48px;
+    }
+
+    .roles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .role-card {
+      background: var(--charcoal);
+      padding: 40px 36px;
+      border-top: 3px solid transparent;
+      transition: border-color 0.2s;
+    }
+
+    .role-card:hover {
+      border-color: var(--orange);
+    }
+
+    .role-icon {
+      font-size: 28px;
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .role-title {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: white;
+      margin-bottom: 10px;
+    }
+
+    .role-desc {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.55);
+      line-height: 1.7;
+    }
+
+    /* ── CTA ── */
+    .cta-strip {
+      background: var(--orange);
+      padding: 64px 48px;
+      text-align: center;
+    }
+
+    .cta-strip h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 40px;
+      font-weight: 700;
+      font-style: italic;
+      color: white;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .cta-strip p {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 36px;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.7;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: white;
+      color: var(--orange);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 16px 40px;
+      text-decoration: none;
+      margin: 0 8px;
+      transition: transform 0.15s;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .cta-btn.outline {
+      background: transparent;
+      color: white;
+      border: 2px solid rgba(255, 255, 255, 0.7);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+
+      .hero-image-col {
+        min-height: 55vw;
+      }
+
+      .hero-content {
+        padding: 56px 32px;
+        height: 100%;
+        /* z-index: 2; */
+      }
+
+      .bio-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+
+      .sidebar {
+        position: static;
+      }
+
+      .impact-stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .beyond-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .beyond-label-col {
+        position: static;
+      }
+
+      .roles-grid {
+        grid-template-columns: 1fr;
+      }
+
+      /* .bio-section{
+        margin-top: -10px;
+        
+      } */
+      .bio-section,
+      .beyond-section {
+        padding: 64px 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="navbar">
+    <div class="nav__container">
+      <a href="index.html" class="nav__brand">
+        <img src="images/logo.png" alt="The Learning Box International">
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+      <div class="nav__menu" id="navMenu">
+        <div class="nav__links">
+          <a href="index.html" class="nav__link">Home</a>
+          <a href="about.html" class="nav__link active">About Us</a>
+          <a href="programs.html" class="nav__link">Programs</a>
+          <div class="nav__dropdown">
+            <button class="nav__link nav__dropdown-toggle">Who We Serve
+              <svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6">
+                <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="nav__dropdown-menu">
+              <a href="programs.html" class="nav__dropdown-item">Students</a>
+              <a href="educators.html" class="nav__dropdown-item">Educators</a>
+              <a href="higher-ed.html" class="nav__dropdown-item">Higher Education</a>
+              <a href="government.html" class="nav__dropdown-item">Government & Institutional</a>
+            </div>
+          </div>
+          <div class="nav__dropdown">
+            <button class="nav__link nav__dropdown-toggle">Consulting
+              <svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6">
+                <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="nav__dropdown-menu">
+              <a href="consulting.html" class="nav__dropdown-item">General Consulting</a>
+              <a href="government.html" class="nav__dropdown-item">Government Contracting</a>
+            </div>
+          </div>
+          <a href="gives-back.html" class="nav__link">TLB Gives Back</a>
+          <a href="contact.html" class="nav__link nav__link--cta">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero">
+
+    <div class="hero-image-col">
+      <img src="images/founder_about.jpeg" alt="Dr. Somachi Kachikwu" class="hero-photo-placeholder"/>
+      <span class="vertical-label">The Learning Box International · Founded 2020</span>
+      <div class="accent-bar"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow">Meet the Founder &amp; CEO</p>
+      <h1>Dr. Somachi<br />Kachikwu</h1>
+      <p class="name-credential">EdD · PMP · Certified Scrum Master</p>
+      <div class="title-badge">The Learning Transformer™</div>
+      <p class="hero-intro">
+        Education strategist. International Development Practitioner. Author. Podcast host. She is a woman who ensures
+        that learning is relevant, engaging, and impactful.
+      </p>
+      <div class="credential-pills">
+        <span class="pill">EdTech Leader</span>
+        <span class="pill">Curriculum Design</span>
+        <span class="pill">AI in Education</span>
+        <span class="pill">Global Development</span>
+        <span class="pill">Workforce Training</span>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══ BIO BODY ══ -->
+  <section class="bio-section">
+    <div class="bio-grid">
+
+      <div class="bio-text">
+        <p>
+          Dr. Somachi Kachikwu — known across her community as Dr. K — built The Learning Box International on a
+          conviction that has guided her entire career: <em>learning, when it is designed with the learner in mind,
+            changes everything.</em>
+        </p>
+
+        <p>
+          With over 20 years of experience spanning K–12 education, higher education, workforce development, and
+          international development, Dr. K has spent her career at the intersection of <span class="highlight">learning
+            science and human transformation</span>. She doesn't design programs to check boxes. She designs them to
+          transform people.
+        </p>
+
+        <p>
+          Before founding TLB, Dr. K served as Director of Curriculum &amp; Digital Learning at Phoenix TS, one of the
+          nation's leading federal IT and cybersecurity training providers, where she built and led curriculum strategy
+          for a rigorous federal training environment. Before that, she managed <span
+            class="green-highlight">USAID-funded education programs across Sub-Saharan Africa</span> through Chemonics
+          International, one of the largest international development firms in the world. She has also served as
+          Executive Director of the Women's Leadership Institute, where she spearheaded leadership programming for women
+          across Africa.
+        </p>
+
+        <p>
+          Her work has touched every level of the learning ecosystem, from rural African classrooms to federal agencies,
+          from K–12 school districts to professional development programs for adults re-entering the workforce. What
+          ties it all together is her signature framework, <span class="highlight">S.P.A.R.K.</span> — Stimulating,
+          Practical, and Relevant Knowledge — which grounds every program TLB designs in real context, real learners,
+          and real results.
+        </p>
+
+        <div class="pull-quote">
+          <blockquote>
+            "Before I design anything, I need to understand who I'm designing for. Stakeholder needs aren't the starting
+            point of good learning design; they are the whole foundation."
+          </blockquote>
+        </div>
+
+        <p>
+          Dr. K holds a Doctorate in Educational Leadership from Marymount University, where her dissertation focused on
+          online professional development for teachers in underserved communities — research that continues to drive
+          TLB's mission. She also holds an MA from University College London, a BA from Wesleyan University, and a
+          Postgraduate Diploma in Educational Leadership from the University of Leicester. She is a certified Project
+          Management Professional (PMP) and Certified Scrum Master, and holds an Acumen Academy Systems Practice
+          Certificate.
+        </p>
+
+        <p>
+          Her thought leadership extends beyond the boardroom. She is the host of the <em>Class Dismissed with Dr.
+            K</em> podcast, a solution-focused platform that amplifies educators in underserved communities worldwide.
+          She is a published education author and a LinkedIn thought leadership voice on AI and education through her
+          series, <em>Learning Transformed.</em> She has been featured as a speaker on the intersection of parenting,
+          technology, and education, most recently on preparing families to be future-ready.
+        </p>
+
+        <p>
+          TLB operates as a <span class="green-highlight">Woman-Owned Small Business (WOSB) and Minority Business
+            Enterprise (MBE)</span>, registered with SAM.gov. Serving both institutional clients through TLB Consulting
+          and families through learnwithTLB, the company is positioned at the frontier of what learning can look like,
+          when it is strategic, equitable, and deeply human.
+        </p>
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+
+        <div class="sidebar-card">
+          <h3>Education</h3>
+          <div class="edu-item">
+            <div class="edu-degree">EdD — Educational Leadership</div>
+            <div class="edu-institution">Marymount University</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-degree">MA — Gender Studies &amp; International Development</div>
+            <div class="edu-institution">University College London (UCL)</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-degree">PG Diploma — Educational Leadership</div>
+            <div class="edu-institution">University of Leicester</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-degree">BA — Women's Studies / Global Economics</div>
+            <div class="edu-institution">Wesleyan University</div>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <h3>Certifications &amp; Credentials</h3>
+          <ul class="cert-list">
+            <li>Project Management Professional (PMP)</li>
+            <li>Certified Scrum Master (CSM)</li>
+            <li>Systems Practice Certificate — Acumen Academy</li>
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <h3>Proprietary Frameworks</h3>
+          <div class="edu-item">
+            <div class="edu-degree">S.P.A.R.K.</div>
+            <div class="edu-institution">Stimulating, Practical, and Relevant Knowledge — Dr. K's foundational design
+              philosophy ensuring every learning experience is rooted in real context and real learner needs.</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-degree">L.E.A.P.</div>
+            <div class="edu-institution">A coaching and growth framework that guides students and professionals through
+              intentional transitions — from where they are to where they are called to be.</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-degree">L.E.A.D.S.</div>
+            <div class="edu-institution">A leadership development framework designed to build capacity in educators,
+              teams, and organizations — equipping people to lead with clarity, purpose, and impact.</div>
+          </div>
+        </div>
+
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- ══ IMPACT STRIP ══ -->
+  <section class="impact-strip">
+    <div class="impact-inner">
+      <p class="impact-label">Career Snapshot</p>
+      <div class="impact-stats">
+        <div class="stat-block">
+          <div class="stat-number">20+</div>
+          <div class="stat-label">Years in education,<br />workforce &amp; development</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number">3</div>
+          <div class="stat-label">Continents where<br />Dr. K's work has reached</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number">2</div>
+          <div class="stat-label">Distinct brands serving<br />institutions &amp; families</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number">∞</div>
+          <div class="stat-label">Commitment to learning<br />that actually transforms</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ BEYOND THE TITLE ══ -->
+  <section class="beyond-section">
+    <div class="beyond-label-col">
+      <h2 class="section-heading">Beyond<br />the <span>title.</span></h2>
+      <p class="section-sub">The whole person behind the work, because the work is personal.</p>
+    </div>
+    <div class="beyond-content">
+      <p>
+        Dr. K is a mother of four sons, and a woman of deep faith. Her lived experience navigating career, motherhood,
+        and mission simultaneously infuse everything she does with authenticity that no credential can manufacture.
+      </p>
+      <p>
+        She co-founded the Books &amp; Desserts Literary Society, a community of women who believe that reading together
+        is its own form of leadership development. She is an active organizer within the FGGC Owerri Class of 1995
+        Trailblazers network and a committed community builder in the DMV area and beyond.
+      </p>
+      <p>
+        She writes. She hosts. She speaks. She mentors. And every Sunday, she leads with faith. Dr. K is not a brand
+        that was built in a boardroom. She is a woman who has done the work, in classrooms, in communities, across time
+        zones, and decided that the world needed more of what she had to offer.
+      </p>
+      <p>
+        Her anchor word is <em><strong>IMPACT</strong></em> — and she is living it out, one bold decision at a time.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══ ROLES ══ -->
+  <section class="roles-section">
+    <div class="roles-inner">
+      <p class="roles-eyebrow">Dr. K Wears Many Hats</p>
+      <div class="roles-grid">
+        <div class="role-card">
+          <span class="role-icon">🎓</span>
+          <div class="role-title">Education Strategist</div>
+          <div class="role-desc">Designing learning systems for schools, agencies, and institutions, built on science,
+            not guesswork.</div>
+        </div>
+        <div class="role-card">
+          <span class="role-icon">🌍</span>
+          <div class="role-title">International Development Practitioner</div>
+          <div class="role-desc">USAID-funded program management across Sub-Saharan Africa; building educator capacity
+            where it matters most.</div>
+        </div>
+        <div class="role-card">
+          <span class="role-icon">🤖</span>
+          <div class="role-title">AI in Education Advocate</div>
+          <div class="role-desc">Leading TLB's AI Ignite Africa initiative and training educators on responsible AI
+            integration in the classroom.</div>
+        </div>
+        <div class="role-card">
+          <span class="role-icon">🎙️</span>
+          <div class="role-title">Podcast Host</div>
+          <div class="role-desc"><em>Class Dismissed with Dr. K</em> — amplifying educators in underserved communities
+            worldwide.</div>
+        </div>
+        <div class="role-card">
+          <span class="role-icon">✍️</span>
+          <div class="role-title">Published Author</div>
+          <div class="role-desc">Published education author whose books celebrate curiosity, community, and the power of
+            showing up in every season of life.</div>
+        </div>
+        <div class="role-card">
+          <span class="role-icon">💡</span>
+          <div class="role-title">Executive &amp; Women's Leadership</div>
+          <div class="role-desc">Executive Director of the Women's Leadership Institute; designing programs that build
+            women as leaders in Africa and beyond.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CTA ══ -->
+  <section class="cta-strip">
+    <h2>Ready to work with Dr. K?</h2>
+    <p>Whether you're an institution looking to transform your learning culture, or a family ready to invest in your
+      student's future, TLB was built for you.</p>
+    <a href="#" class="cta-btn">Work With Us</a>
+    <a href="#" class="cta-btn outline">Download Capability Statement</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand-col">
+          <div class="footer__brand"><img src="images/logo.png" alt="The Learning Box"></div>
+          <p class="footer__tagline">The Learning Box International — transforming learning, developing leaders, and
+            building capacity.</p>
+          <p class="footer__credentials">Inc. 2020 Maryland · WOSB · MBE · SAM.gov Registered · UEI: G2KAMM3WL3A3</p>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__heading">Programs</h4>
+          <a href="programs.html" class="footer__link">AI Advantage</a>
+          <a href="programs.html" class="footer__link">Built to Lead</a>
+          <a href="programs.html" class="footer__link">Career Launchpad</a>
+          <a href="educators.html" class="footer__link">Educator PD</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__heading">Services</h4>
+          <a href="higher-ed.html" class="footer__link">Higher Education</a>
+          <a href="consulting.html" class="footer__link">General Consulting</a>
+          <a href="government.html" class="footer__link">Government Contracting</a>
+          <a href="gives-back.html" class="footer__link">TLB Gives Back</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__heading">Company</h4>
+          <a href="about.html" class="footer__link">About Us</a>
+          <a href="contact.html" class="footer__link">Contact Us</a>
+          <a href="contact.html" class="footer__link">Capability Statement</a>
+          <a href="https://coachingwithdrk.com" class="footer__link footer__link--external" target="_blank"
+            rel="noopener">Coaching with Dr. K ↗</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__contact-details">
+          <span>🏠 Gaithersburg, MD 20882</span>
+          <span class="footer__sep">|</span>
+          <a href="tel:2409181973">📞 240 918 1973</a>
+          <span class="footer__sep">|</span>
+          <a href="mailto:info@learnwithtlb.com">📧 info@learnwithtlb.com</a>
+        </div>
+        <p class="footer__copyright">© <span data-year>2025</span> The Learning Box International LLC. All rights
+          reserved.</p>
+        <p class="footer__coaching-note">1:1 coaching at <a href="https://coachingwithdrk.com" target="_blank"
+            rel="noopener">coachingwithdrk.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
